@@ -54,6 +54,17 @@ See the `record-decision` skill for the routing and the ADR shape.
 - Split unrelated concerns into separate commits.
 - Never `--no-verify` / `--no-gpg-sign` unless explicitly asked.
 
+## Don't commit named individuals
+
+Avoid putting specific people's names (stakeholders, issue reporters,
+teammates, end users) into committed artifacts — docs, code comments,
+commit messages, fixtures. Use a generic role instead: "the stakeholder,"
+"an analyst," "the reporter." Names in tracked files outlive their
+relevance, follow the repo wherever it goes, and create a privacy /
+association footprint in the permanent history. When a name appears in a
+source (an issue author, a quoted request), strip it on the way into the
+repo.
+
 ## Verify, and report faithfully
 
 - Prefer verifying a change against the real running system over assuming it
