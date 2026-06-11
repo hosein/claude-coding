@@ -1,0 +1,8 @@
+{
+  "name": "claude-coding",
+  "description": "Portable Claude Code toolkit — project-agnostic software-craft skills and guidance, usable across (almost) every project. Contains no project- or company-specific content by design.",
+  "author": {
+    "name": "Hosein Babai"
+  },
+  "keywords": ["craft", "skills", "workflow", "decisions"]
+}
