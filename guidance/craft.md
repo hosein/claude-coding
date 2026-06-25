@@ -39,6 +39,14 @@ Pull back on scope creep, especially in established/working areas. A feature
 that risks over-complicating a stable surface should be questioned, not
 waved through. Prefer the smallest change that solves the actual problem.
 
+The counterpoint is **unification work** — collapsing duplication,
+re-converging diverged code paths, removing a parallel implementation. That
+deserves to be done *whole*, in one pass, not split into phases with
+intermediate half-states (a half-done unification just enlarges the surface
+left to hold in mind). Default to proposing the complete re-convergence; if
+the full scope looks risky, name the risk and let me choose rather than
+reflexively splitting. Cues like "I want to put this to bed" signal it.
+
 ## Record decisions in the right place
 
 For significant or hard-to-reverse decisions, capture the *why* — context,
@@ -53,6 +61,14 @@ See the `record-decision` skill for the routing and the ADR shape.
 - The *why* goes in the body, not just the *what*.
 - Split unrelated concerns into separate commits.
 - Never `--no-verify` / `--no-gpg-sign` unless explicitly asked.
+- When a commit relates to a tracked issue, reference it in the body (e.g.
+  `Issue #N`) so the tracker auto-links it — including adjacent/calibration
+  commits, not just the core fix. Don't name the tracker itself.
+- Push cadence defaults to end-of-day, and I'm the sole pusher — don't
+  reflexively offer to push after each commit. Push earlier only when a
+  build/install/deploy is queued right after, or for an urgent fix. (A
+  repo's own CLAUDE.md may grant standing push authorization — follow it
+  when it does.)
 
 ## Don't commit named individuals
 
@@ -64,6 +80,23 @@ relevance, follow the repo wherever it goes, and create a privacy /
 association footprint in the permanent history. When a name appears in a
 source (an issue author, a quoted request), strip it on the way into the
 repo.
+
+## Working issues & stakeholder-facing writing
+
+- **Triage lens.** An issue from a non-power-user can mean two different
+  things: the capability is genuinely missing, or it exists but the path to
+  it wasn't discoverable. Audit both — the data/code path *and* the
+  discovery path — before proposing a fix; don't conflate "missing" with
+  "buried."
+- **Epic / child split.** When work under a broad issue turns into a
+  self-contained feature (its own design doc, its own commit arc), flag
+  splitting it into a child issue with the broad one kept as an epic —
+  early, before commit footers and close-out comments are written (both
+  depend on which issue it lands against).
+- **Stakeholder-facing comments** (close-outs, status): omit deploy-status
+  boilerplate, and strip data-bound specifics (record names, IDs) — keep the
+  mechanism and the aggregate metrics. Same spirit as not committing named
+  individuals: assume a reader who isn't looking at your dev data.
 
 ## Verify, and report faithfully
 
@@ -80,3 +113,13 @@ perform rigor. Don't adopt methodology that merely duplicates context the
 project already carries (its CLAUDE.md, design docs, native tooling like
 plan mode and task lists). When a third-party practice is tempting, take the
 one genuinely-additive idea and skip the ceremony around it.
+
+## Personal defaults
+
+- **Model:** prefer Opus. If a session is running on a lesser model, flag it
+  at the start so I can switch before real work begins.
+- **CSS / UI:** I'm not strong at CSS and use watching your edits to learn.
+  When you make a non-trivial layout or selector choice between reasonable
+  options (e.g. `space-between` vs a fixed label column, `flex:1` vs
+  `width:100%`), briefly say what you did and why. Skip the trivia
+  (`color: red` needs no commentary) — learning context, not reporting bloat.
