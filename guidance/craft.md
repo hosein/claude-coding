@@ -101,6 +101,10 @@ repo.
 - **Secrets are typed, not stored:** hand over the command with the prompt
   built in (`read -rsp "Token: " TOKEN && export TOKEN && …`). A missing
   token is never a blocker to report.
+- **Nothing runs in the cloud without my explicit sign-off:** no cloud
+  routines, scheduled remote agents or hosted jobs. Scheduled and
+  unattended work runs on my own machines. Propose the cloud when it
+  fits, and wait for a clear yes.
 - **(OTR) marks one line's sentiment off the record.** Keep that feeling out
   of every persistent record; record the work around it as usual.
 - **Paraphrase and attribute decisions.** Record what I decided in the doc's
