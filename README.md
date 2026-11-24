@@ -22,8 +22,14 @@ claude-coding/
 ├── .claude-plugin/
 │   └── plugin.json          # plugin manifest (name: claude-coding)
 ├── skills/
-│   └── record-decision/     # generic decision-recording skill
-│       └── SKILL.md
+│   ├── record-decision/     # generic decision-recording skill
+│   │   └── SKILL.md
+│   ├── render-pdf/          # HTML to PDF with headless Chrome, then check and look
+│   │   ├── SKILL.md
+│   │   └── render.sh
+│   └── close-out/           # end-of-session state, commits, verified sync report
+│       ├── SKILL.md
+│       └── repo-state.sh
 ├── guidance/
 │   └── craft.md             # portable working preferences (always-on)
 └── README.md
