@@ -1,7 +1,7 @@
 ---
 name: close-out
 description: End-of-session routine for one person working across sessions and machines. Brings the session-state
-  files up to date (where-things-stand note, task list, worklog), commits and pushes per each repo's rules, and ends
+  files up to date (where-things-stand note, task list, and a worklog where one is kept), commits and pushes per each repo's rules, and ends
   with a verified sync report. Use when asked to close out, wrap up or end the day, and always before switching
   machines.
 ---
@@ -35,17 +35,18 @@ Write each one for a reader who has no transcript.
   - what's next, in order;
   - the open decisions.
 
-  Date it and name the machine. Delete what's no longer true; the worklog keeps the history.
+  Date it and name the machine. Delete what's no longer true; the history lives in git, the task list's done
+  entries, or a worklog where one is kept.
 - **The task list:**
   - mark done what's done;
   - note where the in-flight task stopped;
   - file this session's tangents: a defect seen in passing, a limit accepted for now, a decision deferred, each with
     what would unblock it;
   - prune entries that went stale.
-- **The worklog:** a dated entry covering what was done and why, what was decided and by whom (paraphrased and
+- **The worklog, if the project keeps one:** a dated entry covering what was done and why, what was decided and by whom (paraphrased and
   attributed), and what was verified and how. It isn't a list of commits; git has those.
 - **Findings in their homes:** a decision goes in its decision record, and a lesson goes in memory or the rules.
-  The worklog can point at them, but shouldn't be the only place they exist.
+  A worklog can point at them, but shouldn't be the only place they exist.
 
 ## Step 3: sweep before committing
 
