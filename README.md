@@ -76,3 +76,7 @@ Add a skill when a genuinely portable, repeated friction shows up — and only
 the genuinely-additive part. Resist adding methodology that just restates
 what a project's own context already carries. When in doubt, prefer a few
 lines in `guidance/craft.md` over a whole new skill.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
